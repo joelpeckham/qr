@@ -31,6 +31,17 @@ export function SiteFooter() {
             ))}
           </nav>
         </div>
+        <p className="mt-4 text-xs text-muted-foreground/60">
+          Built by{" "}
+          <a
+            href="https://jpeckham.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-foreground underline-offset-4 hover:underline"
+          >
+            Joel Peckham
+          </a>
+        </p>
       </div>
     </footer>
   );
