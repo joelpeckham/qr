@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { HomeClient } from "@/components/HomeClient";
-import { personRef, relatedApps } from "@/lib/product-graph";
+import { personProfile, personRef, relatedApps } from "@/lib/product-graph";
 
 export const metadata: Metadata = {
   title: "No Bullshit QR Code Generator",
@@ -24,7 +24,7 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      personRef(),
+      personProfile(),
       {
         "@type": "WebApplication",
         "@id": "https://qr.jpeckham.com/#app",
