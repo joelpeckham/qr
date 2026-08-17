@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { HomeClient } from "@/components/HomeClient";
+import { personRef, relatedApps } from "@/lib/product-graph";
 
 export const metadata: Metadata = {
   title: "No Bullshit QR Code Generator",
@@ -22,18 +23,31 @@ export const metadata: Metadata = {
 export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    name: "No Bullshit QR",
-    applicationCategory: "UtilitiesApplication",
-    operatingSystem: "Any",
-    url: "https://qr.jpeckham.com/",
-    description:
-      "Generate a QR code from any URL in seconds. Optional URL shortening. Download SVG or PNG with custom sizing.",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
+    "@graph": [
+      personRef(),
+      {
+        "@type": "WebApplication",
+        "@id": "https://qr.jpeckham.com/#app",
+        name: "No Bullshit QR",
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Any",
+        url: "https://qr.jpeckham.com/",
+        description:
+          "Generate a QR code from any URL in seconds. Optional URL shortening. Download SVG or PNG with custom sizing.",
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+        author: personRef(),
+        creator: personRef(),
+        sameAs: [
+          "https://jpeckham.com/projects/no-bullshit-qr/",
+          "https://github.com/joelpeckham/qr",
+        ],
+        isRelatedTo: relatedApps("qr"),
+      },
+    ],
   };
 
   return (

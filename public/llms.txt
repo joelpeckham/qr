@@ -1,0 +1,26 @@
+# No Bullshit QR
+
+> Free QR code generator. Paste a URL, download SVG or PNG. Optional shortening. No accounts, no paywall.
+
+No Bullshit QR is a free website at https://qr.jpeckham.com. Generation runs in the browser. Shortening is optional and falls back to the original URL if the shortener is unavailable.
+
+## Pages
+
+- [Home](https://qr.jpeckham.com/): Generate a QR code from any URL
+- [QR Code Generator](https://qr.jpeckham.com/qr-code-generator): Landing for the generator
+- [URL to QR](https://qr.jpeckham.com/url-to-qr): Convert a URL into a QR code
+- [Short URL QR](https://qr.jpeckham.com/short-url-qr): Optional shortened-URL QR codes
+- [FAQ](https://qr.jpeckham.com/faq): Sizing, SVG vs PNG, and short URLs
+
+## Notes for crawlers
+
+- No user accounts
+- QR images are drawn in the browser
+- Built by Joel Peckham
+
+## Also by Joel Peckham
+
+- [Joel Peckham](https://jpeckham.com/) — Software portfolio — full-stack and AI developer in Laramie, Wyoming. — [llms.txt](https://jpeckham.com/llms.txt)
+- [lyriic](https://lyriic.com/) — Local-first poetry and lyric editor with syllable counts and meter rulers. — [llms.txt](https://lyriic.com/llms.txt)
+- [chessgator](https://chessgator.com/) — Free browser chess coach. Play Maia; Stockfish explains your moves. — [llms.txt](https://chessgator.com/llms.txt)
+- [uwyoschedule](https://uwyoschedule.org/) — Independent University of Wyoming class schedule planner. — [llms.txt](https://uwyoschedule.org/llms.txt)

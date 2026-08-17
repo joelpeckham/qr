@@ -36,7 +36,7 @@ export function SiteFooter() {
           <a
             href="https://jpeckham.com"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="author noopener noreferrer"
             className="hover:text-foreground underline-offset-4 hover:underline"
           >
             Joel Peckham
